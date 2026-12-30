@@ -1,6 +1,6 @@
 # Enhancing Windows Security with Logon Monitoring and Reporting
 
-Course-end cybersecurity project by **Haritha S Nair** (`harithasarachandran@gmail.com`), focused on configuring Windows Server 2022 audit policies, monitoring failed logon attempts (Event ID `4625`), enabling PowerShell logging, and publishing HTML reports to IIS (`C:\inetpub\wwwroot\security_report.html`).
+Course-end cybersecurity project by **Haritha S Nair** (`nairharithagit@gmail.com`), focused on configuring Windows Server 2022 audit policies, monitoring failed logon attempts (Event ID `4625`), enabling PowerShell logging, and publishing HTML reports to IIS (`C:\inetpub\wwwroot\security_report.html`).
 
 ## Repository Structure
 
